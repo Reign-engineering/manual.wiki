@@ -7,7 +7,7 @@
   <tr>
     <td width="50%" style="vertical-align: top;">
       <ol style="margin: 0; padding-left: 20px;">
-        <li><b>引上管</b>：塑膠管、電纜、電線、接頭</li>
+        <li><b>引上管</b>：保護鐵、塑膠管、電纜、電線、接頭</li>
         <li><b>人孔</b>：人孔圖、白牌</li>
         <li><b>手孔</b>：手孔圖、白牌</li>
         <li><b>基礎台</b>：室卡、配電箱、變壓器、路燈開關</li>
